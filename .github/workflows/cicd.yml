@@ -137,5 +137,6 @@ jobs:
             fi
             printf '%s\n' "$DEPLOYMENTS_JOINED" | tr ',' '\n' | while IFS= read -r deployment; do
               [[ -n "$deployment" ]] || continue
-              kubectl rollout restart deployment/"$deployment"
+              kubectl -n prd rollout restart deployment/"prd-$deployment"
+              kubectl -n prd rollout status deployment/"prd-$deployment" --timeout=180s
             done
