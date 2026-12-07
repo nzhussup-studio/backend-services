@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.7.0](https://github.com/nzhussup-studio/backend-services/compare/v1.6.0...v1.7.0) (2026-12-07)
+
+
+### Features
+
+* optimize cicd to run only on changed services ([cf429c3](https://github.com/nzhussup-studio/backend-services/commit/cf429c3db0d24ca9f6407654f913bbfa87bf41e9))
+* optimize image upload ([62fd269](https://github.com/nzhussup-studio/backend-services/commit/62fd2690e867986da7bf4159eff2cd045f026271))
+* update ci to match new namespace ([94eaec6](https://github.com/nzhussup-studio/backend-services/commit/94eaec6ba16dbc192f85750d06249acae524d97a))
+* update logo ([f88e223](https://github.com/nzhussup-studio/backend-services/commit/f88e223c0dc81e056bc0fdb5e77b04081bc33044))
+
+
+### Bug Fixes
+
+* deploy skips when test skipped ([b884e57](https://github.com/nzhussup-studio/backend-services/commit/b884e572815c1f213461c0ba992424733d803e1f))
+* progress bar regression ([13dbd5a](https://github.com/nzhussup-studio/backend-services/commit/13dbd5a3ea214d0528b66fc6aea8dd49dfef5178))
+* tmp file deletion race condition bug ([128ad89](https://github.com/nzhussup-studio/backend-services/commit/128ad89f6db74e153282b7f7c37c01d971af0183))
+
 ## [1.6.0](https://github.com/nzhussup-studio/backend-services/compare/v1.5.0...v1.6.0) (2026-11-10)
 
 
